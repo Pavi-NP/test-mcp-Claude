@@ -110,13 +110,19 @@ id,name,qty
 Claude accesses these tools through the MCP layer using natural language queries like:
 
 > “Show me all products with their quantities.”
+> 
 > <img width="715" height="705" alt="Screenshot 2026-02-19 at 12 03 30 pm" src="https://github.com/user-attachments/assets/f297f1ee-acfc-4afa-9cae-5cf862cd86fa" />
 
+>
+>
+
 > “How many USBs in total?”
+>
 > <img width="582" height="343" alt="Screenshot 2026-02-19 at 12 06 52 pm" src="https://github.com/user-attachments/assets/646c4805-ad20-4c32-a6ea-dbb912fe28bc" />
 
 The MCP runtime translates those into calls to your Python functions behind the scenes.
 
 ***
+
 
 
