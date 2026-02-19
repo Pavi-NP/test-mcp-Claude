@@ -104,18 +104,6 @@ id,name,qty
 
 ***
 
-## 🧰 File Paths
-
-By default, the inventory file is set to:
-
-```
-<File Path>
-```
-
-You can change this path in the `FILE` constant inside `mcp_file_service.py`.
-
-***
-
 ## 🧠 How It Works
 
 `mcp_file_service.py` registers each CRUD operation as an MCP tool via the `@mcp.tool()` decorator in `fastmcp`.  
@@ -130,4 +118,5 @@ Claude accesses these tools through the MCP layer using natural language queries
 The MCP runtime translates those into calls to your Python functions behind the scenes.
 
 ***
+
 
